@@ -10,6 +10,7 @@ Installation:
 - Run ```./setup.sh install``` to install SLSsteam.
 
 Running:
+
 Open Steam from your Desktop Environment's kickstarter.
 
 
@@ -21,6 +22,7 @@ Installation:
 - Open terminal in same folder where you downloaded the file to and run ```sudo pacman -U SLSsteam-Arch.pkg.tar.zst```
 
 Running:
+
 Open SLSsteam or SLSsteam-native from your Desktop Environment's kickstarter.
 
 
@@ -29,7 +31,7 @@ Open SLSsteam or SLSsteam-native from your Desktop Environment's kickstarter.
 
 Pre requisites:
 - Follow the guide for [Any Distro](https://github.com/AceSLS/SLSsteam/wiki/_new#any-distro).
-- Run SLSsteam once and then enable [SafeMode](https://github.com/AceSLS/SLSsteam/wiki/Configuration#safemode-yesno). Not doing so risks your device soft bricking when the Steam client updates!
+- Run SLSsteam once and then enable [SafeMode](https://github.com/AceSLS/SLSsteam/wiki/Configuration#safemode-yesno). **Not doing this risks your device soft bricking when the Steam client updates!**
 - Disable SteamOS' readonly mode
 - Set a root password
 
@@ -38,6 +40,7 @@ Installation (only required for gamemode):
 - Add ```export LD_AUDIT="/home/deck/.local/share/SLSsteam/SLSsteam.so"``` as the second last line (before the one starting with exec)
 
 Running:
+
 Start Steam in any way imaginable.
 
 
@@ -56,6 +59,7 @@ sls-steam = {
 - Then, add it to your packages
 
 Running:
+
 Run ```SLSsteam``` from the terminal.
 
 
