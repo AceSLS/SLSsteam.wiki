@@ -5,7 +5,7 @@ Configuration file will be created at ~/.config/SLSsteam/config.yaml automatical
 # Options
 #### DisableFamilyShareLock: yes/no
 
-This will disable any shared licenses from getting locked when someone starts using them. Works bi-directionaly, meaning that others can not lock licenses on your client nor will you lock any on theirs.
+This will disable any shared licenses from getting locked when someone starts using them. Works bi-directionaly, meaning that others can not lock licenses on your client nor will you lock any on theirs. Disabling the lock for others respects your UseWhitelist & AppIds setting, so no excluded AppIds will be affected.
 
 
 #### UseWhitelist: yes/no
