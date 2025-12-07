@@ -38,6 +38,7 @@ Pre requisites:
 Installation (only required for gamemode):
 - Open /usr/bin/steam-jupiter in your Editor of choice running as root.
 - Add ```export LD_AUDIT="/home/deck/.local/share/SLSsteam/SLSsteam.so"``` as the second last line (before the one starting with exec)
+- Fully close Steam (if it's open) and make sure it still starts correctly. **Otherwise your Deck will soft brick the next time you reboot your device/switch to gamemode!**
 
 Running:
 
