@@ -25,12 +25,13 @@ This setting is used to control what Games & DLC SLSsteam will unlock.
 
 #### PlayNotOwnedGames: yes/no
 
-Enabling this will automatically unlock any Games installed to any of your Steam Libraries only if they're not excluded by your UseWhitelist & AppIds config options.
+Enabling this will automatically unlock any Games installed to any of your Steam Libraries only if they're not excluded by your UseWhitelist & AppIds config options. While this is automatic using AdditionalApps instead is highly encouraged!
 
 
 #### AdditionalApps: List of positive numbers
 
 This setting does almost the same as PlayNotOwnedGames. In addition it adds any AppId specified here to the list of your subscribed apps, which will make them visible in the Steam client. This can be used to unlock DLC on some games using Denuvo & bypass low violence checks.
+
 
 #### DlcData: List of positive numbers, containing a map of positive numbers : string
 
@@ -47,9 +48,26 @@ Any AppId specified in this list will think Steam has no connection & is in offl
 The first positive number is the AppId you want to replace with the second positive number. This can be used to play online in games not using any Auth Tickets to validate legit ownership.
 
 
+#### IdleStatus:
+
+  AppId: positive number \
+  Title: "custom title"
+
+Shows your account as playing the specified Game when no other games are running.
+
+
+#### UnownedStatus:
+
+  AppId: positive number \
+  Title: "custom title"
+
+Shows your account as playing the specified Game when any games are running. Only displays publicly for unowned ones.
+
+
 #### DenuvoGames: List of positive numbers containing lists of positive numbers
 
 The first positive number specifies a users AccountId you want to bind AppIds to so they do not unlock on the wrong accounts. Only really useful for keeping external Denuvo activations from breaking by running them on the wrong account.
+
 
 #### DenuvoSpoof: yes/no
 
@@ -58,6 +76,7 @@ Candidate for removal, since it seemingly achieves nothing. Enabling this will c
 
 #### BlockEncryptedAppTickets: yes/no
 
+**HAS BEEN REMOVED!**
 Stop Encrypted App Tickets from actually being received by the game that requested it. This will effectively only store them in the Ticket Cache.
 
 
@@ -79,6 +98,11 @@ Similiar to SafeMode but instead of not loading SLSsteam entirely it will only p
 #### NotifyInit: yes/no
 
 Enabling this will show a notification when SLSsteam successfully loaded.
+
+
+#### API: yes/no
+
+Enabling this will allow users/software to send commands to SLSsteam by writing them into /tmp/SLSsteam.API
 
 
 #### LogLevel: Positive number between 0-6
