@@ -27,16 +27,16 @@ Open SLSsteam or SLSsteam-native from your Desktop Environment's kickstarter.
 
 
 
-# SteamOS
+# SteamOS / Bazzite
 
 Pre requisites:
 - Follow the guide for [Any Distro](https://github.com/AceSLS/SLSsteam/wiki/_new#any-distro).
 - Run SLSsteam once and then enable [SafeMode](https://github.com/AceSLS/SLSsteam/wiki/Configuration#safemode-yesno). **Not doing this risks your device soft bricking when the Steam client updates!**
-- Disable SteamOS' readonly mode
+- Disable readonly mode
 - Set a root password
 
 Installation (only required for gamemode):
-- Open /usr/bin/steam-jupiter in your Editor of choice running as root.
+- Open /usr/bin/steam in your Editor of choice running as root.
 - Add ```export LD_AUDIT="/home/deck/.local/share/SLSsteam/SLSsteam.so"``` as the second last line (before the one starting with exec)
 - Fully close Steam (if it's open) and make sure it still starts correctly. **Otherwise your Deck will soft brick the next time you reboot your device/switch to gamemode!**
 
@@ -62,9 +62,3 @@ sls-steam = {
 Running:
 
 Run ```SLSsteam``` from the terminal.
-
-
-
-# Bazzite (Added & written by [Bota334](https://github.com/Bota334))
-
-Check out [this](https://github.com/AceSLS/SLSsteam/issues/32#issuecomment-3610154500) issue for a script and instructions.
