@@ -30,7 +30,7 @@ Open SLSsteam or SLSsteam-native from your Desktop Environment's kickstarter.
 # SteamOS / Bazzite
 
 Pre requisites:
-- Follow the guide for [Any Distro](https://github.com/AceSLS/SLSsteam/wiki/_new#any-distro).
+- Follow the guide for [Any Distro](#any-distro)
 - Run SLSsteam once and then enable [SafeMode](https://github.com/AceSLS/SLSsteam/wiki/Configuration#safemode-yesno). **Not doing this risks your device soft bricking when the Steam client updates!**
 - Disable readonly mode
 - Set a root password
