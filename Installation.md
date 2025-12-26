@@ -35,7 +35,7 @@ Pre requisites:
 - Run SLSsteam once and then enable [SafeMode](https://github.com/AceSLS/SLSsteam/wiki/Configuration#safemode-yesno). **Not doing this risks your device soft bricking when the Steam client updates!**
 - Disable readonly mode
 - Set a root password
-- Run ```ln -sf /usr/lib32/libcurl.so.4 ~/.steam/steam/ubuntu12_32/libcurl.so.4``` in a Terminal
+- Run ```ln -sf /usr/lib32/libcurl.* ~/.steam/steam/ubuntu12_32/``` in a Terminal
 
 Installation (only required for gamemode):
 - Open /usr/bin/steam in your Editor of choice running as root.
