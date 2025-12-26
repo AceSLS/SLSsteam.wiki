@@ -3,6 +3,7 @@
 Pre requisites:
 - 32 bit glibc
 - 32 bit OpenSSL
+- 32 bit curl
 
 Installation:
 - Get latest SLSsteam-Any.7z from [releases](https://github.com/AceSLS/SLSsteam/releases).
