@@ -45,7 +45,7 @@ Any AppId specified in this list will think Steam has no connection & is in offl
 
 #### FakeAppIds: Map of positive number : positive number
 
-The first positive number is the AppId you want to replace with the second positive number. This can be used to play online in games not using any Auth Tickets to validate legit ownership.
+The first positive number is the AppId you want to replace with the second positive number. This can be used to play online in some games.
 
 
 #### IdleStatus:
