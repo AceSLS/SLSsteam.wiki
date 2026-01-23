@@ -1,3 +1,10 @@
+# Index
+1. [Any Distro](#any-distro)
+2. [Arch Linux](#arch-linux)
+3. [SteamOS](#steamos)
+4. [NixOS](#nixos-added--written-by-developermikey)
+5. [Alternative install scripts](#alternative-install-scripts)
+
 # Any Distro
 
 Pre requisites:
@@ -63,3 +70,7 @@ sls-steam = {
 Running:
 
 Run ```SLSsteam``` from the terminal.
+
+
+# Alternative install scripts
+[h3adcr-b](https://github.com/Deadboy666/h3adcr-b) by [Deadboy666](https://github.com/Deadboy666): Automatically downloads latest SLSsteam release, updates Steam, patches ~/.steam/steam/steam.sh & disables Steamclient updates. Works on Arch, SteamOS, Bazzite, Fedora, Debian & Flatpak version of Steam
