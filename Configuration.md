@@ -37,6 +37,10 @@ This setting does almost the same as PlayNotOwnedGames. In addition it adds any 
 
 This is only needed for a minority of games with more than 64 DLC which do not include an internal list of DLC to check for.
 
+#### AppTokens: Map of positive number : positive number
+
+Used to query an Apps product information from Steam. Mostly used to fix "invalid configuration" error.
+
 
 #### FakeOffline: List of positive numbers
 
@@ -62,6 +66,11 @@ Shows your account as playing the specified Game when no other games are running
   Title: "custom title"
 
 Shows your account as playing the specified Game when any games are running. Only displays publicly for unowned ones.
+
+
+#### GameTitles: Map of positive number : string
+
+Used to override owned game titles.
 
 
 #### DenuvoGames: List of positive numbers containing lists of positive numbers
@@ -103,6 +112,16 @@ Enabling this will show a notification when SLSsteam successfully loaded.
 #### API: yes/no
 
 Enabling this will allow users/software to send commands to SLSsteam by writing them into /tmp/SLSsteam.API
+
+
+#### FakeEmail: string
+
+Changes your users' E-Mail clientsidedly.
+
+
+#### FakeWalletBalance: number
+
+Changes your users' Wallet Balance clientsidedly.
 
 
 #### LogLevel: Positive number between 0-6
