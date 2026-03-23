@@ -3,7 +3,8 @@
 2. [Arch Linux](#arch-linux)
 3. [SteamOS](#steamos)
 4. [NixOS](#nixos-added--written-by-developermikey)
-5. [Alternative install scripts](#alternative-install-scripts)
+5. [Flatpak](#flatpak-added-by-skrimix)
+6. [Alternative install scripts](#alternative-install-scripts)
 
 # Any Distro
 
@@ -70,6 +71,20 @@ sls-steam = {
 Running:
 
 Run ```SLSsteam``` from the terminal.
+
+
+
+# Flatpak (Added by [skrimix](https://github.com/skrimix))
+
+Installation:
+- Get latest SLSsteam-Any.7z from [releases](https://github.com/AceSLS/SLSsteam/releases).
+- Extract it somewhere, go into the newly created SLSsteam directory and open a terminal there.
+- Run ```./setup.sh flatpak-install``` to install SLSsteam.
+
+Running:
+
+Open the Steam flatpak in any way imaginable.
+
 
 
 # Alternative install scripts
