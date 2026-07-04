@@ -1,5 +1,5 @@
 # Location
-Configuration file will be created at ~/.config/SLSsteam/config.yaml automatically by SLSsteam if it does not exist.
+Configuration file will be created at ~/.config/SLSsteam/config.yaml (or ~/.var/app/com.valvesoftware.Steam/.config/SLSsteam/config.yaml for flatpak) automatically by SLSsteam if it does not exist.
 
 
 # Options
@@ -20,7 +20,7 @@ Enabling this will prevent PlayNotOwnedGames from automatically unlocking everyt
 
 #### AppIds: List of positive numbers
 
-This setting is used to control what Games & DLC SLSsteam will unlock.
+This setting is used to control what Games & DLC SLSsteam will unlock. In blacklist mode you can specify a Game's AppId to disable all DLC unlocks for that game.
 
 
 #### PlayNotOwnedGames: yes/no
@@ -60,33 +60,19 @@ The first positive number is the AppId you want to replace with the second posit
 Shows your account as playing the specified Game when no other games are running.
 
 
-#### UnownedStatus:
-
-  AppId: positive number \
-  Title: "custom title"
-
-Shows your account as playing the specified Game when any games are running. Only displays publicly for unowned ones.
-
-
 #### GameTitles: Map of positive number : string
 
 Used to override owned game titles.
 
 
+#### SubscriptionTimestamps: Map of positive number : positive number
+
+Used to specify when exactly an AppId has been subscribed to. Probably purely cosmetic.
+
+
 #### DenuvoGames: List of positive numbers containing lists of positive numbers
 
 The first positive number specifies a users AccountId you want to bind AppIds to so they do not unlock on the wrong accounts. Only really useful for keeping external Denuvo activations from breaking by running them on the wrong account.
-
-
-#### DenuvoSpoof: yes/no
-
-Candidate for removal, since it seemingly achieves nothing. Enabling this will change the owning AccountId of anything specified in the DenuvoGames setting instead of blocking their unlock.
-
-
-#### BlockEncryptedAppTickets: yes/no
-
-**HAS BEEN REMOVED!**
-Stop Encrypted App Tickets from actually being received by the game that requested it. This will effectively only store them in the Ticket Cache.
 
 
 #### SafeMode: yes/no
@@ -112,6 +98,11 @@ Enabling this will show a notification when SLSsteam successfully loaded.
 #### API: yes/no
 
 Enabling this will allow users/software to send commands to SLSsteam by writing them into /tmp/SLSsteam.API
+
+
+#### DisableCloud: yes/no
+
+Enabling this will automatically turn off the Steamcloud for unlocked games. Enabled by default since Valve's backend blocks uploads to unowned AppIds. Set to no when using [CloudRedirect](https://github.com/Selectively11/CloudRedirect)
 
 
 #### FakeEmail: string
