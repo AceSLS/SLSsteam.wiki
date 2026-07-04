@@ -22,6 +22,9 @@ Running:
 
 Open Steam from your Desktop Environment's kickstarter.
 
+Uninstall:
+- Run ```./setup.sh uninstall``` inside the extracted SLSsteam directory to uninstall SLSsteam again.
+
 
 
 # Arch Linux
@@ -34,6 +37,9 @@ Running:
 
 Open SLSsteam or SLSsteam-native from your Desktop Environment's kickstarter.
 
+
+Uninstall:
+- Run ```sudo pacman -Rns slssteam``` to uninstall again.
 
 
 # SteamOS
