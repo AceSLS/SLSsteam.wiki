@@ -64,6 +64,7 @@ Start Steam in any way imaginable.
 # NixOS (Added & written by [DeveloperMikey](https://github.com/DeveloperMikey))
 
 Installation:
+
 - Add this to your flake inputs:
 
 ```nix
@@ -72,11 +73,22 @@ sls-steam = {
   inputs.nixpkgs.follows = "nixpkgs";
 };
 ```
-- Then, add it to your packages
 
-Running:
+- Configure steam env to include SLSsteam
 
-Run ```SLSsteam``` from the terminal.
+```nix
+programs.steam = {
+  package = pkgs.steam.override {
+    extraEnv = {
+      LD_AUDIT = "${
+        inputs.sls-steam.packages.${pkgs.stdenv.hostPlatform.system}.sls-steam
+      }/library-inject.so:${
+        inputs.sls-steam.packages.${pkgs.stdenv.hostPlatform.system}.sls-steam
+      }/SLSsteam.so";
+    };
+  };
+};
+```
 
 
 
