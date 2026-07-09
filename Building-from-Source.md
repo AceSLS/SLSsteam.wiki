@@ -2,10 +2,10 @@
 
 ### For the native build:
 - make
-- g++ (multilibs)
+- g++ (multilib)
 - pkg-conf
-- OpenSSL (32 bit)
-- curl (32 bit)
+- Dev package for OpenSSL (32 bit)
+- Dev package for curl (32 bit)
 - Dotnet 9 SDK (for building ticket-grabber & schema-grabber)
 
 ### Optional:
