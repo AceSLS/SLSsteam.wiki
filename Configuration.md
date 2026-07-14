@@ -13,19 +13,9 @@ This will disable any shared licenses from getting locked when someone starts us
 Enabling this will turn the AppIds setting into a whitelist mode instead of the default blacklist mode.
 
 
-#### AutoFilterList: yes/no
-
-Enabling this will prevent PlayNotOwnedGames from automatically unlocking everything besides Games & Software in your Library.
-
-
 #### AppIds: List of positive numbers
 
-This setting is used to control what Games & DLC SLSsteam will unlock. In blacklist mode you can specify a Game's AppId to disable all DLC unlocks for that game.
-
-
-#### PlayNotOwnedGames: yes/no
-
-Enabling this will automatically unlock any Games installed to any of your Steam Libraries only if they're not excluded by your UseWhitelist & AppIds config options. While this is automatic using AdditionalApps instead is highly encouraged!
+This setting is used to control what Games & DLC SLSsteam will unlock. If you add a game's AppId here it'll ex-/include all it's children AppIds too.
 
 
 #### AdditionalApps: List of positive numbers
@@ -50,6 +40,16 @@ Any AppId specified in this list will think Steam has no connection & is in offl
 #### FakeAppIds: Map of positive number : positive number
 
 The first positive number is the AppId you want to replace with the second positive number. This can be used to play online in some games.
+
+
+#### ManifestIds: Map of positive number: positive number
+
+The first positive number is the DepotId you want to override the ManifestId with the second number. Can be used to download old game versions and also to lock owned games to a specific version.
+
+
+#### DepotBlacklist: List of positive numbers
+
+If you for some reason don't want steam to download a specific depot add it's Id here.
 
 
 #### IdleStatus:
@@ -103,6 +103,11 @@ Enabling this will allow users/software to send commands to SLSsteam by writing 
 #### DisableCloud: yes/no
 
 Enabling this will automatically turn off the Steamcloud for unlocked games. Enabled by default since Valve's backend blocks uploads to unowned AppIds. Set to no when using [CloudRedirect](https://github.com/Selectively11/CloudRedirect)
+
+
+#### DisableUpdates: yes/no
+
+Toggles wheter SLSsteam should block Steam from getting information about updates. Only works on unowned games, use ManifestIds for owned ones.
 
 
 #### FakeEmail: string
