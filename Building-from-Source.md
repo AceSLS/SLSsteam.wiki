@@ -51,4 +51,4 @@ Done! Now there should be 2 files inside the bin directory. You can now continue
 
 # Extra
 
-If you want to create the release zips you can just run ```make zips``` or ```sh docker/build.sh zips``` depending on your prefered way to build SLSsteam.
+If you want to create the release zips you can just run ```make release``` or ```sh docker/build.sh release``` depending on your prefered way to build SLSsteam.
