@@ -133,6 +133,10 @@ None = 6
 This setting will specify the minimum log level for something to be written into ~/.SLSsteam.log
 
 
+#### DumpClientInterfaces: yes/no
+
+Dump all IClientInterface*Map virtual function tables used by SLSsteam into SLSsteam's logfile.
+
 #### ExtendedLogging: yes/no
 
 Will log any IPC functions the Steam client runs. Only useful for debugging.
