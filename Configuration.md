@@ -72,7 +72,13 @@ Used to specify when exactly an AppId has been subscribed to. Probably purely co
 
 #### DenuvoGames: List of positive numbers containing lists of positive numbers
 
-The first positive number specifies a users AccountId you want to bind AppIds to so they do not unlock on the wrong accounts. Only really useful for keeping external Denuvo activations from breaking by running them on the wrong account.
+The first positive number specifies a users AccountId or SteamId64 you want to bind AppIds to so they do not unlock on the wrong accounts. Only really useful for keeping external Denuvo activations from breaking by running them on the wrong account.
+
+
+#### SteamIdOverride: Map of positive number : positive number
+
+The first positive number is the AppId you want to change the SteamId for, the second one is either a AccountId, SteamId64 or 0 to use the SteamId from the AppId's cached AppOwnershipTicket.
+Can be used to workaround Account locked games. Also necessary for some games that get your SteamId before requesting a ticket.
 
 
 #### SafeMode: yes/no
@@ -109,6 +115,10 @@ Enabling this will automatically turn off the Steamcloud for unlocked games. Ena
 
 Toggles wheter SLSsteam should block Steam from getting information about updates. Only works on unowned games, use ManifestIds for owned ones.
 
+
+#### FakeName: string
+
+Changes your Persona Name clientsidedly.
 
 #### FakeEmail: string
 
