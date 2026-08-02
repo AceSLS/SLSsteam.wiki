@@ -44,6 +44,12 @@ Uninstall:
 
 # SteamOS
 
+Foreword:
+
+I'd highly recommend you check out [Alternative Install scripts](#alternative-install-scripts) instead.
+This guide just exists for people that want to install SLSsteam themself. **Making sure your Steam still starts successfully after
+a config change still applies, no matter how you install SLSsteam! Otherwise if you messed up your deck might just softbrick itself on next reboot/switch to gamemode.**
+
 Pre requisites:
 - Follow the guide for [Any Distro](#any-distro)
 - Run SLSsteam once and then enable [SafeMode](https://github.com/AceSLS/SLSsteam/wiki/Configuration#safemode-yesno). **Not doing this risks your device soft bricking when the Steam client updates!**
@@ -57,7 +63,7 @@ Installation (only required for gamemode):
 
 Running:
 
-Start Steam in any way imaginable.
+Start Steam in any way imaginable. **Make sure to always check wheter Steam still opens after a change to your config! Otherwise you risk softbricking your device.**
 
 
 
