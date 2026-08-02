@@ -46,7 +46,7 @@ Uninstall:
 
 Foreword:
 
-I'd highly recommend you check out [Alternative Install scripts](#alternative-install-scripts) instead.
+I'd highly recommend you check out the [alternative install scripts](#alternative-install-scripts) section instead.
 This guide just exists for people that want to install SLSsteam themself. **Making sure your Steam still starts successfully after
 a config change still applies, no matter how you install SLSsteam! Otherwise if you messed up your deck might just softbrick itself on next reboot/switch to gamemode.**
 
