@@ -27,9 +27,15 @@ This setting does almost the same as PlayNotOwnedGames. In addition it adds any 
 
 This is only needed for a minority of games with more than 64 DLC which do not include an internal list of DLC to check for.
 
+
 #### AppTokens: Map of positive number : positive number
 
 Used to query an Apps product information from Steam. Mostly used to fix "invalid configuration" error.
+
+
+#### CDKeys: Map of positive number : string
+
+Legacy CD keys required by some games. Steam uses these to add them to the registry to verify a valid purchase in some games so specifying one here can help them run. If none are specified SLSsteam will make one up.
 
 
 #### FakeOffline: List of positive numbers
@@ -39,7 +45,7 @@ Any AppId specified in this list will think Steam has no connection & is in offl
 
 #### FakeAppIds: Map of positive number : positive number
 
-The first positive number is the AppId you want to replace with the second positive number. This can be used to play online in some games.
+The first positive number is the AppId you want to replace with the second positive number. This can be used to play online in some games. You must not run two apps with the same FakeAppId. Doing so will most likely cause undefined behaviour, possibly breaking savegames, stats and more.
 
 
 #### ManifestIds: Map of positive number: positive number
@@ -81,14 +87,14 @@ The first positive number is the AppId you want to change the SteamId for, the s
 Can be used to workaround Account locked games. Also necessary for some games that get your SteamId before requesting a ticket.
 
 
+#### MaxSchemaTries: positive number
+
+Controls how many profiles SLSsteam should try to get achievement schemas from. Achievement schemas are required for games to be able to track your achievements & stats. If SLSsteam is unable to fetch a valid schema with the max amount of tries it will fall back to using the one on disk.
+
+
 #### SafeMode: yes/no
 
 Enabling this will make sure your Steam client has been known to not crash when using SLSsteam, otherwise SLSsteam will automatically disable itself. This should be enabled on any device using SteamOS to prevent it from repeatedly crashing and entering a soft bricked state.
-
-
-#### Notifications: yes/no
-
-Turns notifications on/off.
 
 
 #### WarnHashMissmatch: yes/no
@@ -103,7 +109,7 @@ Enabling this will show a notification when SLSsteam successfully loaded.
 
 #### API: yes/no
 
-Enabling this will allow users/software to send commands to SLSsteam by writing them into /tmp/SLSsteam.API
+Enabling this will allow users/software to send commands to SLSsteam by writing them into /tmp/SLSsteam.API. Read [API.md](https://github.com/AceSLS/SLSsteam/blob/main/API.md) for a list of available commands.
 
 
 #### DisableCloud: yes/no
@@ -130,17 +136,21 @@ Changes your users' E-Mail clientsidedly.
 Changes your users' Wallet Balance clientsidedly.
 
 
-#### LogLevel: Positive number between 0-6
+#### LogLevels: positive number
 
-Log levels:
-Once = 0
-Debug = 1
-Info = 2
-NotifyShort = 3
-NotifyLong = 4
-Warn = 5
-None = 6
-This setting will specify the minimum log level for something to be written into ~/.SLSsteam.log
+Available log levels: \
+Trace = 0x1 -> Used for tracing. Not available in releases \
+Once = 0x2 -> Messages with this flag only get logged once \
+Debug = 0x4 -> Messages with this flag are meant for debugging \
+Warn = 0x8 -> This flag means something went wrong but it's not terrible \
+Error = 0x10 -> This flag means something went wrong and it's terrible/can't be recovered from. SLSsteam behaviour is affected \
+Info = 0x20 -> Messages with this flag are meant for the user \
+NotifyShort = 0x40 -> Messages with this flag will make a notification appear for 10 seconds \
+NotifyLong = 0x80 -> Messages with this flag will make a notification appear for 30 seconds
+
+LogLevels below Warn are stripped from release versions. If you want to use them use a debug version. \
+LogLevels are bitwise flags, so for example to only show Long Notifications & Errors use 0x90 (calculated via 0x80 or 0x10). \
+Default config enables everything.
 
 
 #### DumpClientInterfaces: yes/no
