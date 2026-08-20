@@ -14,7 +14,7 @@ Pre requisites:
 - 32 bit curl
 
 Installation:
-- Get latest SLSsteam-Any.7z from [releases](https://github.com/AceSLS/SLSsteam/releases).
+- Get latest SLSsteam-Any-release.7z from [releases](https://github.com/AceSLS/SLSsteam/releases).
 - Extract it somewhere, go into the newly created SLSsteam directory and open a terminal there.
 - Run ```./setup.sh install``` to install SLSsteam.
 
@@ -30,7 +30,7 @@ Uninstall:
 # Arch Linux
 
 Installation:
-- Grab SLSsteam-Arch.pkg.tar.zst from [releases](https://github.com/AceSLS/SLSsteam/releases).
+- Grab SLSsteam-Arch-release.pkg.tar.zst from [releases](https://github.com/AceSLS/SLSsteam/releases).
 - Open terminal in same folder where you downloaded the file to and run ```sudo pacman -U SLSsteam-Arch.pkg.tar.zst```
 
 Running:
@@ -101,7 +101,7 @@ programs.steam = {
 # Flatpak (Added by [skrimix](https://github.com/skrimix))
 
 Installation:
-- Get latest SLSsteam-Any.7z from [releases](https://github.com/AceSLS/SLSsteam/releases).
+- Get latest SLSsteam-Any-release.7z from [releases](https://github.com/AceSLS/SLSsteam/releases).
 - Extract it somewhere, go into the newly created SLSsteam directory and open a terminal there.
 - Run ```./setup.sh flatpak-install``` to install SLSsteam.
 
