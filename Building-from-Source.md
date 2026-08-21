@@ -27,7 +27,7 @@ git clone "https://github.com/AceSLS/SLSsteam"
 ```
 To clone the latest development version (these get fixes/features sooner, but might or might not be bugged):
 ```bash
-git clone "https://github.com/AceSLS/SLSsteam --branch dev
+git clone "https://github.com/AceSLS/SLSsteam" --branch dev
 ```
 
 Afterwards navigate into the newly cloned directory by running
