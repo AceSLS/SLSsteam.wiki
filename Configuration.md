@@ -125,12 +125,12 @@ Enabling this will show a notification when SLSsteam successfully loaded.
 
 #### API: yes/no
 
-Enabling this will allow users/software to send commands to SLSsteam by writing them into /tmp/SLSsteam.API. Read [API.md](https://github.com/AceSLS/SLSsteam/blob/main/API.md) for a list of available commands.
+Enabling this will allow users/software to send commands to SLSsteam by writing them into /tmp/SLSsteam.API. Read [docs/API/README.md](https://github.com/AceSLS/SLSsteam/blob/dev/docs/API/README.md) for a list of available commands.
 
 
 #### Plugins: yes/no
 
-Controls wheter SLSsteam runs lua plugins from CONFIG_DIR/plugins. Plugins get executed via LuaJIT, so the things they can do are basically limitless. **Only run plugins you trust! They can exert full control over your steamClient**
+Controls wheter SLSsteam runs lua plugins from CONFIG_DIR/plugins. Plugins get executed via LuaJIT, so the things they can do are basically limitless. **Only run plugins you trust! They can have full control over your steamClient**. Check out [docs/Lua](https://github.com/AceSLS/SLSsteam/tree/dev/docs/Lua) for a list of available Lua commands & an example.
 
 
 #### DisableCloud: yes/no
