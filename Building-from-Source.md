@@ -6,6 +6,7 @@
 - pkg-conf
 - Dev package for OpenSSL (32 bit)
 - Dev package for curl (32 bit)
+- Dev package for LuaJIT (only headers needed, since the source code includes a precompiled static binary)
 - Dotnet 9 SDK (for building ticket-grabber & schema-grabber)
 
 ### Optional:
