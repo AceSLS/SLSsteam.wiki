@@ -87,9 +87,25 @@ The first positive number is the AppId you want to change the SteamId for, the s
 Can be used to workaround Account locked games. Also necessary for some games that get your SteamId before requesting a ticket.
 
 
+#### SmartTickets: positive number
+
+SteamDRM = 0x1 \
+Denuvo = 0x2
+
+Enabling this setting will make SLSsteam analyse any process that connects to the Steamclient to detect DRMs to make the steamId spoofing logic for tickets just a tad smarter. Value for it gets calculated the same way LogLevels does.
+
+
 #### MaxSchemaTries: positive number
 
 Controls how many profiles SLSsteam should try to get achievement schemas from. Achievement schemas are required for games to be able to track your achievements & stats. If SLSsteam is unable to fetch a valid schema with the max amount of tries it will fall back to using the one on disk.
+
+
+#### LaunchOptions: Map of positive number : string
+
+Using this allows you to fully overwrite or modify what steam would launch for specific appIds, or 2 special appIds which overwrite all (unowned) games. \
+4294967294: Sets the launch option for all unowned apps \
+4294967295: Sets the launch option for all apps (gets overwritten by the unowned one, if it exists) \
+Additionally it supports using %command% to write the original launch command from steam into whatever you set it to.
 
 
 #### SafeMode: yes/no
@@ -110,6 +126,11 @@ Enabling this will show a notification when SLSsteam successfully loaded.
 #### API: yes/no
 
 Enabling this will allow users/software to send commands to SLSsteam by writing them into /tmp/SLSsteam.API. Read [API.md](https://github.com/AceSLS/SLSsteam/blob/main/API.md) for a list of available commands.
+
+
+#### Plugins: yes/no
+
+Controls wheter SLSsteam runs lua plugins from CONFIG_DIR/plugins. Plugins get executed via LuaJIT, so the things they can do are basically limitless. **Only run plugins you trust! They can exert full control over your steamClient**
 
 
 #### DisableCloud: yes/no
