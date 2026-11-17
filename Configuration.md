@@ -5,7 +5,7 @@ Configuration file will be created at ~/.config/SLSsteam/config.yaml (or ~/.var/
 # Options
 #### DisableFamilyShareLock: yes/no
 
-This will disable any shared licenses from getting locked when someone starts using them. Works bi-directionaly, meaning that others can not lock licenses on your client nor will you lock any on theirs. Disabling the lock for others respects your UseWhitelist & AppIds setting, so no excluded AppIds will be affected.
+This will disable any shared licenses from getting locked when someone starts using them. **You can not use the same license multiple times anymore. Valve's backend will disconnect you if you try to**. If you plan on doing so combine this setting with FakeAppIds to prevent the kicks and (hopefully) keep online functionality for multiplayer among family members intact.
 
 
 #### UseWhitelist: yes/no
@@ -85,14 +85,6 @@ The first positive number specifies a users AccountId or SteamId64 you want to b
 
 The first positive number is the AppId you want to change the SteamId for, the second one is either a AccountId, SteamId64 or 0 to use the SteamId from the AppId's cached AppOwnershipTicket.
 Can be used to workaround Account locked games. Also necessary for some games that get your SteamId before requesting a ticket.
-
-
-#### SmartTickets: positive number
-
-SteamDRM = 0x1 \
-Denuvo = 0x2
-
-Enabling this setting will make SLSsteam analyse any process that connects to the Steamclient to detect DRMs to make the steamId spoofing logic for tickets just a tad smarter. Value for it gets calculated the same way LogLevels does.
 
 
 #### MaxSchemaTries: positive number
@@ -176,7 +168,7 @@ Default config enables everything.
 
 #### DumpClientInterfaces: yes/no
 
-Dump all IClientInterface*Map virtual function tables used by SLSsteam into SLSsteam's logfile.
+Dump all IClientInterface*Map virtual function tables into SLSsteam's logfile.
 
 #### ExtendedLogging: yes/no
 
