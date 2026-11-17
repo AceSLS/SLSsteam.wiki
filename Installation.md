@@ -9,9 +9,9 @@
 # Any Distro
 
 Pre requisites:
-- 32 bit glibc
-- 32 bit OpenSSL
-- 32 bit curl
+- curl
+- glibc
+- dbus
 
 Installation:
 - Get latest SLSsteam-Any-release.7z from [releases](https://github.com/AceSLS/SLSsteam/releases).
@@ -58,7 +58,7 @@ Pre requisites:
 
 Installation (only required for gamemode):
 - Open /usr/bin/steam in your Editor of choice running as root.
-- Add ```export LD_AUDIT="/home/deck/.local/share/SLSsteam/library-inject.so:/home/deck/.local/share/SLSsteam/SLSsteam.so"``` as the second last line (before the one starting with exec)
+- Add ```export LD_AUDIT="/home/deck/.local/share/SLSsteam/SLSsteam.so"``` as the second last line (before the one starting with exec)
 - Fully close Steam (if it's open) and make sure it still starts correctly. **Otherwise your Deck will soft brick the next time you reboot your device/switch to gamemode!**
 
 Running:
@@ -88,8 +88,6 @@ programs.steam = {
     extraEnv = {
       LD_AUDIT = "${
         inputs.sls-steam.packages.${pkgs.stdenv.hostPlatform.system}.sls-steam
-      }/library-inject.so:${
-        inputs.sls-steam.packages.${pkgs.stdenv.hostPlatform.system}.sls-steam
       }/SLSsteam.so";
     };
   };
@@ -113,3 +111,4 @@ Open the Steam flatpak in any way imaginable.
 
 # Alternative install scripts
 [h3adcr-b](https://github.com/Deadboy666/h3adcr-b) by [Deadboy666](https://github.com/Deadboy666): Automatically downloads latest SLSsteam release, updates Steam, patches ~/.steam/steam/steam.sh & disables Steamclient updates. Works on Arch, SteamOS, Bazzite, Fedora, Debian & Flatpak version of Steam
+
