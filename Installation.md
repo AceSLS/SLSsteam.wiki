@@ -39,7 +39,7 @@ Open SLSsteam or SLSsteam-native from your Desktop Environment's kickstarter.
 
 
 Uninstall:
-- Run ```sudo pacman -Rns slssteam``` to uninstall again.
+- Run ```sudo pacman -Rns slssteam-git``` to uninstall again.
 
 
 # SteamOS
